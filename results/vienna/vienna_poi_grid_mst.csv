@@ -1,0 +1,2 @@
+length,length_lcc,coverage,directness,directness_lcc,poi_coverage,components,overlap_biketrack,overlap_bikeable,efficiency_global,efficiency_local,efficiency_global_routed,efficiency_local_routed,directness_lcc_linkwise,directness_all_linkwise
+255052.9730000005,255052.9730000005,224.31029616257868,0.45119363383400146,0.45119363383400146,126,1,2959.828999999998,113337.81300000015,0.43923073008351887,0.0,0,0,0.5058799932231207,0.5058799932231207
